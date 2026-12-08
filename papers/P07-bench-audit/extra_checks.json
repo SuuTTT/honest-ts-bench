@@ -1,0 +1,134 @@
+{
+ "calibration": {
+  "pairs": 823,
+  "rule_decidable": 614,
+  "welch_p05": 576,
+  "both": 572,
+  "rule_not_welch": 42,
+  "welch_not_rule": 4,
+  "rank_test_min_p_3v3": 0.1
+ },
+ "signs": {
+  "Crossformer": {
+   "cells": 14,
+   "published_better": 1,
+   "rerun_better": 13
+  },
+  "TimesNet": {
+   "cells": 11,
+   "published_better": 11,
+   "rerun_better": 0
+  },
+  "iTransformer": {
+   "cells": 7,
+   "published_better": 6,
+   "rerun_better": 1
+  }
+ },
+ "self": {
+  "SECrossformer_vs_Crossformer": {
+   "cells": 7,
+   "variant_wins": 2,
+   "decidable_variant_wins": 1,
+   "decidable_backbone_wins": 5,
+   "rows": [
+    {
+     "cell": "ECL-336",
+     "variant_better_mean": false,
+     "decidable": true,
+     "gap": 14.8,
+     "spread_var": 4.6,
+     "spread_base": 4.2
+    },
+    {
+     "cell": "ECL-720",
+     "variant_better_mean": false,
+     "decidable": true,
+     "gap": 12.3,
+     "spread_var": 9.7,
+     "spread_base": 2.0
+    },
+    {
+     "cell": "Traffic-192",
+     "variant_better_mean": false,
+     "decidable": true,
+     "gap": 5.0,
+     "spread_var": 3.8,
+     "spread_base": 0.9
+    },
+    {
+     "cell": "PEMS07-96",
+     "variant_better_mean": true,
+     "decidable": true,
+     "gap": 47.8,
+     "spread_var": 7.8,
+     "spread_base": 17.0
+    },
+    {
+     "cell": "Traffic-336",
+     "variant_better_mean": false,
+     "decidable": true,
+     "gap": 7.2,
+     "spread_var": 0.9,
+     "spread_base": 3.9
+    },
+    {
+     "cell": "Traffic-720",
+     "variant_better_mean": false,
+     "decidable": true,
+     "gap": 7.1,
+     "spread_var": 2.8,
+     "spread_base": 1.6
+    },
+    {
+     "cell": "PEMS04-48",
+     "variant_better_mean": true,
+     "decidable": false,
+     "gap": 42.4,
+     "spread_var": 1.9,
+     "spread_base": 48.1
+    }
+   ]
+  },
+  "MultiRel_vs_iTransformer": {
+   "cells": 4,
+   "variant_wins": 4,
+   "decidable_variant_wins": 4,
+   "decidable_backbone_wins": 0,
+   "rows": [
+    {
+     "cell": "PEMS07-12",
+     "variant_better_mean": true,
+     "decidable": true,
+     "gap": 5.6,
+     "spread_var": 1.9,
+     "spread_base": 0.2
+    },
+    {
+     "cell": "PEMS07-24",
+     "variant_better_mean": true,
+     "decidable": true,
+     "gap": 8.0,
+     "spread_var": 1.4,
+     "spread_base": 0.2
+    },
+    {
+     "cell": "PEMS07-48",
+     "variant_better_mean": true,
+     "decidable": true,
+     "gap": 12.0,
+     "spread_var": 1.4,
+     "spread_base": 0.5
+    },
+    {
+     "cell": "PEMS07-96",
+     "variant_better_mean": true,
+     "decidable": true,
+     "gap": 14.9,
+     "spread_var": 3.3,
+     "spread_base": 1.5
+    }
+   ]
+  }
+ }
+}

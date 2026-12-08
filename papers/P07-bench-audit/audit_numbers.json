@@ -1,0 +1,2642 @@
+{
+ "record": {
+  "total": 529,
+  "canonical": 205,
+  "tagged": 324,
+  "with_config": 140,
+  "with_ablation": 193,
+  "runs": 615,
+  "models": [
+   "Autoformer",
+   "Crossformer",
+   "DLinear",
+   "FEDformer",
+   "MultiRel",
+   "Nonstationary_Transformer",
+   "PatchTST",
+   "SECrossformer",
+   "StructMamba",
+   "TimeMixer",
+   "TimesNet",
+   "iTransformer"
+  ],
+  "n_models": 12,
+  "datasets": [
+   "ECL",
+   "PEMS03",
+   "PEMS04",
+   "PEMS07",
+   "PEMS08",
+   "Traffic"
+  ],
+  "n_datasets": 6,
+  "max_abs_mean_mse_vs_recomputed": 6.666666666665932e-05,
+  "all_provenance_metrics_npy_index1": false,
+  "all_have_harvest_date": true,
+  "protocol_block": {
+   "pipeline": "Time-Series-Library",
+   "seq_len": 96,
+   "seeds": 3
+  }
+ },
+ "coverage": {
+  "per_model": {
+   "Autoformer": {
+    "PEMS03": "xxxx",
+    "PEMS04": "oooo",
+    "PEMS07": "xxxx",
+    "PEMS08": "xxxx",
+    "ECL": "xxxx",
+    "Traffic": "xxxx",
+    "n": 20
+   },
+   "Crossformer": {
+    "PEMS03": "xxxx",
+    "PEMS04": "xxxx",
+    "PEMS07": "xxxx",
+    "PEMS08": "xxxx",
+    "ECL": "ooxx",
+    "Traffic": "oxxx",
+    "n": 21
+   },
+   "DLinear": {
+    "PEMS03": "xxxx",
+    "PEMS04": "xxxx",
+    "PEMS07": "xxxx",
+    "PEMS08": "xxxx",
+    "ECL": "xxxx",
+    "Traffic": "xxxx",
+    "n": 24
+   },
+   "FEDformer": {
+    "PEMS03": "xxxx",
+    "PEMS04": "oooo",
+    "PEMS07": "xxxx",
+    "PEMS08": "oooo",
+    "ECL": "xxxx",
+    "Traffic": "xxxx",
+    "n": 16
+   },
+   "Nonstationary_Transformer": {
+    "PEMS03": "xxxx",
+    "PEMS04": "oooo",
+    "PEMS07": "xxxx",
+    "PEMS08": "oooo",
+    "ECL": "xxxx",
+    "Traffic": "xxxx",
+    "n": 16
+   },
+   "PatchTST": {
+    "PEMS03": "xxxx",
+    "PEMS04": "xxxx",
+    "PEMS07": "xxxx",
+    "PEMS08": "oooo",
+    "ECL": "xxxx",
+    "Traffic": "xxxx",
+    "n": 20
+   },
+   "TimeMixer": {
+    "PEMS03": "xxxx",
+    "PEMS04": "xxxx",
+    "PEMS07": "xxxx",
+    "PEMS08": "xxxx",
+    "ECL": "xxxx",
+    "Traffic": "xxxx",
+    "n": 24
+   },
+   "TimesNet": {
+    "PEMS03": "xxxx",
+    "PEMS04": "xxxx",
+    "PEMS07": "xxxx",
+    "PEMS08": "xxxx",
+    "ECL": "xxxx",
+    "Traffic": "xxxx",
+    "n": 24
+   },
+   "iTransformer": {
+    "PEMS03": "oxxx",
+    "PEMS04": "oooo",
+    "PEMS07": "xxxx",
+    "PEMS08": "oooo",
+    "ECL": "oooo",
+    "Traffic": "oooo",
+    "n": 7
+   },
+   "SECrossformer": {
+    "PEMS03": "oooo",
+    "PEMS04": "ooxo",
+    "PEMS07": "ooox",
+    "PEMS08": "oooo",
+    "ECL": "oxxx",
+    "Traffic": "oxxx",
+    "n": 8
+   },
+   "MultiRel": {
+    "PEMS03": "oooo",
+    "PEMS04": "oooo",
+    "PEMS07": "xxxx",
+    "PEMS08": "oooo",
+    "ECL": "xoox",
+    "Traffic": "xxxx",
+    "n": 10
+   },
+   "StructMamba": {
+    "PEMS03": "oooo",
+    "PEMS04": "xxxx",
+    "PEMS07": "xxxx",
+    "PEMS08": "xxxx",
+    "ECL": "ooox",
+    "Traffic": "ooxx",
+    "n": 15
+   }
+  },
+  "per_dataset": {
+   "PEMS03": 35,
+   "PEMS04": 25,
+   "PEMS07": 45,
+   "PEMS08": 24,
+   "ECL": 36,
+   "Traffic": 40
+  },
+  "complete_blocks": 46,
+  "blocks": 72,
+  "off_grid_cells": [],
+  "iTransformer_cells": [
+   [
+    "iTransformer",
+    "PEMS03",
+    24
+   ],
+   [
+    "iTransformer",
+    "PEMS03",
+    48
+   ],
+   [
+    "iTransformer",
+    "PEMS03",
+    96
+   ],
+   [
+    "iTransformer",
+    "PEMS07",
+    12
+   ],
+   [
+    "iTransformer",
+    "PEMS07",
+    24
+   ],
+   [
+    "iTransformer",
+    "PEMS07",
+    48
+   ],
+   [
+    "iTransformer",
+    "PEMS07",
+    96
+   ]
+  ]
+ },
+ "harvest": {
+  "first": "2026-06-11",
+  "last": "2026-07-11",
+  "gpu_type_mentions": {
+   "3070": 7,
+   "3060": 47,
+   "5060": 37,
+   "A4000": 115,
+   "P4000": 3,
+   "A16": 30
+  },
+  "n_gpu_types": 6,
+  "boxes": {
+   "22734 (RTX 3070 Laptop)": 6,
+   "40230497 (RTX 3060)": 9,
+   "40121712 (RTX 5060)": 5,
+   "40230626 (RTX 3060)": 12,
+   "40424707 (RTX 3060)": 7,
+   "40424707": 1,
+   "40230497": 1,
+   "22734": 1,
+   "40121712": 1,
+   "40680574 GPU0 (A4000)": 2,
+   "40230645 (Quadro P4000)": 2,
+   "22734 (RTX 3070)": 1,
+   "40230645 (P4000)": 1,
+   "40680574 GPU1 (A4000)": 4,
+   "A16/mamba/5060-harvested": 20,
+   "A4000x2-gpu0/1": 2,
+   "A16/mamba/5060/A4000-canonical": 9,
+   "A4000x2": 92,
+   "A16-mamba": 1,
+   "5060": 3,
+   "RTX3060": 19,
+   "A4000-b": 6
+  },
+  "all_records_dates": [
+   "2026-06-11",
+   "2026-07-18"
+  ]
+ },
+ "hardware_status": {
+  "('Crossformer', 'PEMS08', 96)": "OOM at batch 32 on 8GB RTX 3070 (forward pass, TwoStageAttention); batch-16 retry staged (fixup_P08.sh), runs after TimesNet grid",
+  "('Crossformer', 'PEMS07', 96)": "OOM at batch 8 on 8GB RTX 5060; batch-4 retry staged (fixup_P07.sh) after TimesNet grid"
+ },
+ "canonical_notes_mentioning_batch_or_OOM": {},
+ "matched": {
+  "n": 32,
+  "all": {
+   "n": 32,
+   "median": -2.0097,
+   "min": -67.4212,
+   "max": 71.8437,
+   "exceed_own_spread": 20,
+   "rerun_better": 17
+  },
+  "by_model": {
+   "iTransformer": {
+    "n": 7,
+    "median": 34.0,
+    "min": -1.7413,
+    "max": 65.1559,
+    "exceed_own_spread": 7,
+    "rerun_better": 1
+   },
+   "TimesNet": {
+    "n": 11,
+    "median": 9.7318,
+    "min": -8.4956,
+    "max": 71.8437,
+    "exceed_own_spread": 5,
+    "rerun_better": 3
+   },
+   "Crossformer": {
+    "n": 14,
+    "median": -25.8941,
+    "min": -67.4212,
+    "max": 6.6502,
+    "exceed_own_spread": 8,
+    "rerun_better": 13
+   }
+  },
+  "by_horizon": {
+   "12": {
+    "n": 9,
+    "median": -1.7413,
+    "min": -30.7483,
+    "max": 10.549,
+    "exceed_own_spread": 6,
+    "rerun_better": 5
+   },
+   "24": {
+    "n": 9,
+    "median": 7.6792,
+    "min": -40.2036,
+    "max": 17.1003,
+    "exceed_own_spread": 5,
+    "rerun_better": 4
+   },
+   "48": {
+    "n": 9,
+    "median": -7.861,
+    "min": -39.5432,
+    "max": 36.3636,
+    "exceed_own_spread": 5,
+    "rerun_better": 6
+   },
+   "96": {
+    "n": 5,
+    "median": 64.187,
+    "min": -67.4212,
+    "max": 71.8437,
+    "exceed_own_spread": 4,
+    "rerun_better": 2
+   }
+  },
+  "by_dataset": {
+   "PEMS03": {
+    "n": 10,
+    "median": 7.5724,
+    "min": -29.3704,
+    "max": 64.187,
+    "exceed_own_spread": 4,
+    "rerun_better": 4
+   },
+   "PEMS04": {
+    "n": 7,
+    "median": -21.5285,
+    "min": -67.4212,
+    "max": 14.822,
+    "exceed_own_spread": 4,
+    "rerun_better": 5
+   },
+   "PEMS07": {
+    "n": 8,
+    "median": 1.3448,
+    "min": -34.373,
+    "max": 65.1559,
+    "exceed_own_spread": 5,
+    "rerun_better": 4
+   },
+   "PEMS08": {
+    "n": 7,
+    "median": -8.4956,
+    "min": -39.5432,
+    "max": 71.8437,
+    "exceed_own_spread": 7,
+    "rerun_better": 4
+   }
+  },
+  "range_pp": 139.2649,
+  "abs_gt10": 21,
+  "abs_gt20": 15,
+  "h12_max_abs": 30.7483,
+  "h96_cells": [
+   [
+    [
+     "Crossformer",
+     "PEMS04",
+     96
+    ],
+    -67.4212
+   ],
+   [
+    [
+     "Crossformer",
+     "PEMS03",
+     96
+    ],
+    -20.0509
+   ],
+   [
+    [
+     "iTransformer",
+     "PEMS03",
+     96
+    ],
+    64.187
+   ],
+   [
+    [
+     "iTransformer",
+     "PEMS07",
+     96
+    ],
+    65.1559
+   ],
+   [
+    [
+     "TimesNet",
+     "PEMS08",
+     96
+    ],
+    71.8437
+   ]
+  ],
+  "models_by_dataset": {
+   "PEMS03": [
+    "Crossformer",
+    "TimesNet",
+    "iTransformer"
+   ],
+   "PEMS04": [
+    "Crossformer",
+    "TimesNet"
+   ],
+   "PEMS07": [
+    "Crossformer",
+    "TimesNet",
+    "iTransformer"
+   ],
+   "PEMS08": [
+    "Crossformer",
+    "TimesNet"
+   ]
+  },
+  "sources_by_model": {
+   "iTransformer": {
+    "iTransformer paper row": 7
+   },
+   "TimesNet": {
+    "S-Mamba paper table": 9,
+    "S-Mamba table": 1,
+    "CrossFormer-table-style row": 1
+   },
+   "Crossformer": {
+    "S-Mamba paper table (propagated from iTransformer Table 9)": 2,
+    "S-Mamba paper table": 8,
+    "iTransformer Table 9 via S-Mamba": 4
+   }
+  },
+  "pref_from_tagged_record": [
+   [
+    [
+     "iTransformer",
+     "PEMS03",
+     24
+    ],
+    "published-style e4/d512/lr1e-3 (fixed across horizons)"
+   ],
+   [
+    [
+     "iTransformer",
+     "PEMS03",
+     48
+    ],
+    "published-style e4/d512/lr1e-3 (fixed across horizons)"
+   ],
+   [
+    [
+     "iTransformer",
+     "PEMS03",
+     96
+    ],
+    "published-style e4/d512/lr1e-3 (fixed across horizons)"
+   ],
+   [
+    [
+     "iTransformer",
+     "PEMS07",
+     12
+    ],
+    "EXACT official script"
+   ],
+   [
+    [
+     "iTransformer",
+     "PEMS07",
+     24
+    ],
+    "EXACT official script"
+   ],
+   [
+    [
+     "iTransformer",
+     "PEMS07",
+     48
+    ],
+    "EXACT official script"
+   ],
+   [
+    [
+     "iTransformer",
+     "PEMS07",
+     96
+    ],
+    "EXACT official script"
+   ]
+  ],
+  "cells": [
+   {
+    "k": [
+     "Crossformer",
+     "PEMS03",
+     12
+    ],
+    "p": 0.09,
+    "m": 0.0636,
+    "delta": -29.3704,
+    "s": 1.7305,
+    "source": "iTransformer Table 9 via S-Mamba"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS03",
+     24
+    ],
+    "p": 0.121,
+    "m": 0.108,
+    "delta": -10.7713,
+    "s": 42.2353,
+    "source": "iTransformer Table 9 via S-Mamba"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS03",
+     48
+    ],
+    "p": 0.202,
+    "m": 0.2154,
+    "delta": 6.6502,
+    "s": 43.7258,
+    "source": "iTransformer Table 9 via S-Mamba"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS03",
+     96
+    ],
+    "p": 0.262,
+    "m": 0.2095,
+    "delta": -20.0509,
+    "s": 33.2272,
+    "source": "iTransformer Table 9 via S-Mamba"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS04",
+     12
+    ],
+    "p": 0.098,
+    "m": 0.0679,
+    "delta": -30.7483,
+    "s": 1.3261,
+    "source": "S-Mamba paper table (propagated from iTransformer Table 9)"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS04",
+     24
+    ],
+    "p": 0.131,
+    "m": 0.0783,
+    "delta": -40.2036,
+    "s": 4.7234,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS04",
+     48
+    ],
+    "p": 0.205,
+    "m": 0.1609,
+    "delta": -21.5285,
+    "s": 48.1144,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS04",
+     96
+    ],
+    "p": 0.402,
+    "m": 0.131,
+    "delta": -67.4212,
+    "s": 58.6409,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS07",
+     12
+    ],
+    "p": 0.094,
+    "m": 0.0677,
+    "delta": -27.9433,
+    "s": 37.9429,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS07",
+     24
+    ],
+    "p": 0.139,
+    "m": 0.1358,
+    "delta": -2.2782,
+    "s": 35.5583,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS07",
+     48
+    ],
+    "p": 0.311,
+    "m": 0.2041,
+    "delta": -34.373,
+    "s": 15.5316,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS08",
+     12
+    ],
+    "p": 0.165,
+    "m": 0.1368,
+    "delta": -17.1111,
+    "s": 2.4129,
+    "source": "S-Mamba paper table (propagated from iTransformer Table 9)"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS08",
+     24
+    ],
+    "p": 0.215,
+    "m": 0.1637,
+    "delta": -23.845,
+    "s": 7.2679,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "Crossformer",
+     "PEMS08",
+     48
+    ],
+    "p": 0.315,
+    "m": 0.1904,
+    "delta": -39.5432,
+    "s": 3.1725,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "TimesNet",
+     "PEMS03",
+     12
+    ],
+    "p": 0.085,
+    "m": 0.094,
+    "delta": 10.549,
+    "s": 14.2604,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "TimesNet",
+     "PEMS03",
+     24
+    ],
+    "p": 0.123,
+    "m": 0.144,
+    "delta": 17.1003,
+    "s": 33.8116,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "TimesNet",
+     "PEMS03",
+     48
+    ],
+    "p": 0.202,
+    "m": 0.1902,
+    "delta": -5.8251,
+    "s": 38.4791,
+    "source": "CrossFormer-table-style row"
+   },
+   {
+    "k": [
+     "TimesNet",
+     "PEMS04",
+     12
+    ],
+    "p": 0.087,
+    "m": 0.0955,
+    "delta": 9.7318,
+    "s": 5.1327,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "TimesNet",
+     "PEMS04",
+     24
+    ],
+    "p": 0.103,
+    "m": 0.1183,
+    "delta": 14.822,
+    "s": 18.2638,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "TimesNet",
+     "PEMS04",
+     48
+    ],
+    "p": 0.187,
+    "m": 0.1723,
+    "delta": -7.861,
+    "s": 45.386,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "TimesNet",
+     "PEMS07",
+     12
+    ],
+    "p": 0.082,
+    "m": 0.0856,
+    "delta": 4.4309,
+    "s": 7.1234,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "TimesNet",
+     "PEMS08",
+     12
+    ],
+    "p": 0.112,
+    "m": 0.12,
+    "delta": 7.1429,
+    "s": 6.5833,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "TimesNet",
+     "PEMS08",
+     24
+    ],
+    "p": 0.141,
+    "m": 0.1616,
+    "delta": 14.6336,
+    "s": 4.3927,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "TimesNet",
+     "PEMS08",
+     48
+    ],
+    "p": 0.226,
+    "m": 0.2068,
+    "delta": -8.4956,
+    "s": 1.354,
+    "source": "S-Mamba paper table"
+   },
+   {
+    "k": [
+     "TimesNet",
+     "PEMS08",
+     96
+    ],
+    "p": 0.226,
+    "m": 0.3884,
+    "delta": 71.8437,
+    "s": 35.9712,
+    "source": "S-Mamba table"
+   },
+   {
+    "k": [
+     "iTransformer",
+     "PEMS03",
+     24
+    ],
+    "p": 0.093,
+    "m": 0.1009,
+    "delta": 8.4946,
+    "s": 0.6938,
+    "source": "iTransformer paper row"
+   },
+   {
+    "k": [
+     "iTransformer",
+     "PEMS03",
+     48
+    ],
+    "p": 0.125,
+    "m": 0.1675,
+    "delta": 34.0,
+    "s": 2.6269,
+    "source": "iTransformer paper row"
+   },
+   {
+    "k": [
+     "iTransformer",
+     "PEMS03",
+     96
+    ],
+    "p": 0.164,
+    "m": 0.2693,
+    "delta": 64.187,
+    "s": 6.9077,
+    "source": "iTransformer paper row"
+   },
+   {
+    "k": [
+     "iTransformer",
+     "PEMS07",
+     12
+    ],
+    "p": 0.067,
+    "m": 0.0658,
+    "delta": -1.7413,
+    "s": 0.1519,
+    "source": "iTransformer paper row"
+   },
+   {
+    "k": [
+     "iTransformer",
+     "PEMS07",
+     24
+    ],
+    "p": 0.088,
+    "m": 0.0948,
+    "delta": 7.6792,
+    "s": 0.208,
+    "source": "iTransformer paper row"
+   },
+   {
+    "k": [
+     "iTransformer",
+     "PEMS07",
+     48
+    ],
+    "p": 0.11,
+    "m": 0.15,
+    "delta": 36.3636,
+    "s": 0.5333,
+    "source": "iTransformer paper row"
+   },
+   {
+    "k": [
+     "iTransformer",
+     "PEMS07",
+     96
+    ],
+    "p": 0.139,
+    "m": 0.2296,
+    "delta": 65.1559,
+    "s": 1.4811,
+    "source": "iTransformer paper row"
+   }
+  ],
+  "tagged_pref_record_notes": {
+   "('iTransformer', 'PEMS03', 24)": "Capacity decomposition: canonical d256 0.1002 -> d512/e4 0.0972 -> published 0.093. Capacity explains ~half the published gap at pred-24; per-horizon lr/e5 tuning presumably the rest (exact-script runs queued on dual-A4000).",
+   "('iTransformer', 'PEMS03', 48)": "Capacity does NOTHING at pred-48 (canonical 0.1651 -> d512/e4 0.1639) yet published row is 0.125. The 24% residual gap must be per-horizon tuning (official script mixes e5/lr1e-4) or non-reproducibility - exact-script blocks staged on this box.",
+   "('iTransformer', 'PEMS03', 96)": "DIVERGED 3/3 SEEDS (MSE>1.0). Naive capacity scaling at lr1e-3 catastrophically unstable at long horizon - exactly the Limitation-3 instability the MultiRel/StructMamba stability analysis predicts. The published 0.164 therefore requires the official script's per-horizon lr1e-4/e5 settings; exact-script verification staged (ITEX). Canonical d256 converges fine (0.2755).",
+   "('iTransformer', 'PEMS07', 12)": "Reproduces (0.0679 vs 0.067) - PEMS07 short-horizon row is honest; the failure is PEMS04-specific so far.",
+   "('iTransformer', 'PEMS07', 24)": "Exact-script = canonical d256 (0.0969); published 0.088 ~10% favorable - mild non-reproduction.",
+   "('iTransformer', 'PEMS07', 48)": "DIVERGED 3/3 SEEDS at N=883 with iT's OWN official config - second adversarial divergence (after PEMS03-96 d512). Published 0.110 unreachable; canonical d256 converges stably (0.1572). Full-attention instability at scale, exactly as the StructMamba/MultiRel stability analysis predicts.",
+   "('iTransformer', 'PEMS07', 96)": "THIRD official-config divergence (3/3 seeds, MSE 1.7-1.9). iT official configs now diverge at PEMS03-96, PEMS07-48, PEMS07-96. Canonical d256 converges at all of these (0.2485 here). Published long-horizon iT rows are unreachable from the official scripts in our environment."
+  }
+ },
+ "pref_null_on_canonical": 26,
+ "pref_nonnull_not_matched": [
+  [
+   [
+    "S-Mamba",
+    "PEMS04",
+    12
+   ],
+   0.076,
+   "S-Mamba paper (itr=1)"
+  ],
+  [
+   [
+    "iTransformer",
+    "PEMS04",
+    12
+   ],
+   0.078,
+   "iTransformer paper row as cited by DMamba"
+  ],
+  [
+   [
+    "iTransformer",
+    "PEMS03",
+    12
+   ],
+   0.071,
+   "iTransformer paper row"
+  ],
+  [
+   [
+    "S-Mamba",
+    "PEMS04",
+    24
+   ],
+   0.084,
+   "S-Mamba paper (itr=1)"
+  ],
+  [
+   [
+    "S-Mamba",
+    "PEMS04",
+    48
+   ],
+   0.115,
+   "S-Mamba paper (itr=1)"
+  ],
+  [
+   [
+    "iTransformer",
+    "PEMS04",
+    12
+   ],
+   0.078,
+   "iTransformer paper row"
+  ],
+  [
+   [
+    "iTransformer",
+    "PEMS04",
+    24
+   ],
+   0.095,
+   "iTransformer paper row"
+  ],
+  [
+   [
+    "iTransformer",
+    "PEMS04",
+    48
+   ],
+   0.12,
+   "iTransformer paper row"
+  ],
+  [
+   [
+    "iTransformer",
+    "PEMS04",
+    96
+   ],
+   0.15,
+   "iTransformer paper row"
+  ],
+  [
+   [
+    "S-Mamba",
+    "PEMS04",
+    96
+   ],
+   0.137,
+   "S-Mamba paper (itr=1)"
+  ],
+  [
+   [
+    "S-Mamba",
+    "PEMS04",
+    12
+   ],
+   0.076,
+   "S-Mamba paper (their tuned d1024 config)"
+  ],
+  [
+   [
+    "S-Mamba",
+    "PEMS04",
+    24
+   ],
+   0.084,
+   "S-Mamba paper (tuned config)"
+  ],
+  [
+   [
+    "S-Mamba",
+    "PEMS04",
+    48
+   ],
+   0.115,
+   "S-Mamba paper (tuned config)"
+  ],
+  [
+   [
+    "S-Mamba",
+    "PEMS04",
+    96
+   ],
+   0.137,
+   "S-Mamba paper (tuned config)"
+  ],
+  [
+   [
+    "iTransformer",
+    "PEMS08",
+    12
+   ],
+   0.079,
+   "iTransformer paper row"
+  ],
+  [
+   [
+    "iTransformer",
+    "PEMS08",
+    24
+   ],
+   0.115,
+   "iTransformer paper row"
+  ],
+  [
+   [
+    "iTransformer",
+    "PEMS08",
+    48
+   ],
+   0.186,
+   "iTransformer paper row"
+  ],
+  [
+   [
+    "iTransformer",
+    "PEMS08",
+    96
+   ],
+   0.221,
+   "iTransformer paper row"
+  ]
+ ],
+ "spread": {
+  "per_model": {
+   "Autoformer": {
+    "n": 20,
+    "median": 12.1025,
+    "min": 3.1398,
+    "max": 113.6451,
+    "argmax": [
+     "Autoformer",
+     "PEMS03",
+     96
+    ]
+   },
+   "Crossformer": {
+    "n": 21,
+    "median": 7.2679,
+    "min": 0.8713,
+    "max": 58.6409,
+    "argmax": [
+     "Crossformer",
+     "PEMS04",
+     96
+    ]
+   },
+   "DLinear": {
+    "n": 24,
+    "median": 0.1144,
+    "min": 0.0,
+    "max": 0.9242,
+    "argmax": [
+     "DLinear",
+     "PEMS07",
+     96
+    ]
+   },
+   "FEDformer": {
+    "n": 16,
+    "median": 2.9362,
+    "min": 0.6376,
+    "max": 42.9562,
+    "argmax": [
+     "FEDformer",
+     "PEMS03",
+     48
+    ]
+   },
+   "Nonstationary_Transformer": {
+    "n": 16,
+    "median": 3.003,
+    "min": 0.3429,
+    "max": 9.7835,
+    "argmax": [
+     "Nonstationary_Transformer",
+     "PEMS03",
+     24
+    ]
+   },
+   "PatchTST": {
+    "n": 20,
+    "median": 0.7338,
+    "min": 0.0931,
+    "max": 2.9139,
+    "argmax": [
+     "PatchTST",
+     "PEMS07",
+     48
+    ]
+   },
+   "TimeMixer": {
+    "n": 24,
+    "median": 3.3553,
+    "min": 0.0029,
+    "max": 10.9324,
+    "argmax": [
+     "TimeMixer",
+     "PEMS04",
+     96
+    ]
+   },
+   "TimesNet": {
+    "n": 24,
+    "median": 7.3713,
+    "min": 0.3478,
+    "max": 45.386,
+    "argmax": [
+     "TimesNet",
+     "PEMS04",
+     48
+    ]
+   },
+   "iTransformer": {
+    "n": 7,
+    "median": 0.6938,
+    "min": 0.1519,
+    "max": 6.9077,
+    "argmax": [
+     "iTransformer",
+     "PEMS03",
+     96
+    ]
+   },
+   "SECrossformer": {
+    "n": 8,
+    "median": 4.2189,
+    "min": 0.9322,
+    "max": 9.733,
+    "argmax": [
+     "SECrossformer",
+     "ECL",
+     720
+    ]
+   },
+   "MultiRel": {
+    "n": 10,
+    "median": 1.4083,
+    "min": 0.2321,
+    "max": 3.3319,
+    "argmax": [
+     "MultiRel",
+     "ECL",
+     720
+    ]
+   },
+   "StructMamba": {
+    "n": 15,
+    "median": 1.7623,
+    "min": 0.3356,
+    "max": 6.0642,
+    "argmax": [
+     "StructMamba",
+     "ECL",
+     720
+    ]
+   }
+  },
+  "all_min": 0.0,
+  "all_max": 113.6451,
+  "all_median": 2.5201,
+  "argmin": [
+   "DLinear",
+   "PEMS03",
+   12
+  ],
+  "argmax": [
+   "Autoformer",
+   "PEMS03",
+   96
+  ],
+  "n_cells_below_0p05": 8,
+  "models_median_gt": {
+   "2": 7,
+   "3": 6,
+   "5": 3
+  },
+  "autoformer_P03_96_seeds": [
+   0.478712797164917,
+   0.5922598838806152,
+   1.423760175704956
+  ],
+  "cells_with_seed_gt_1": {
+   "('Autoformer', 'PEMS03', 96)": [
+    {
+     "seed": 1.423760175704956,
+     "siblings": [
+      0.478712797164917,
+      0.5922598838806152
+     ],
+     "ratio_to_sib_median": 2.6588,
+     "ratio_to_cell_median": 2.4039,
+     "spread": 113.6451
+    }
+   ],
+   "('Autoformer', 'PEMS07', 96)": [
+    {
+     "seed": 1.4988919496536255,
+     "siblings": [
+      0.798658013343811,
+      0.7705616354942322
+     ],
+     "ratio_to_sib_median": 1.9104,
+     "ratio_to_cell_median": 1.8768,
+     "spread": 71.2161
+    }
+   ]
+  },
+  "records_any_with_seed_gt_1": [
+   [
+    [
+     "iTransformer",
+     "PEMS08",
+     48
+    ],
+    "EXACT official script",
+    null
+   ],
+   [
+    [
+     "iTransformer",
+     "PEMS08",
+     96
+    ],
+    "EXACT official script",
+    null
+   ],
+   [
+    [
+     "Autoformer",
+     "PEMS04",
+     96
+    ],
+    "canonical d256 label_len48 (decoder models)",
+    null
+   ],
+   [
+    [
+     "S-Mamba",
+     "PEMS03",
+     96
+    ],
+    "PUBLISHED (d1024/e4)",
+    null
+   ],
+   [
+    [
+     "Autoformer",
+     "PEMS03",
+     96
+    ],
+    null,
+    null
+   ],
+   [
+    [
+     "Autoformer",
+     "PEMS07",
+     96
+    ],
+    null,
+    null
+   ]
+  ],
+  "autoformer_without_diverged": {
+   "n": 18,
+   "median": 10.8503,
+   "max": 70.4027
+  },
+  "autoformer_h96": {
+   "('Autoformer', 'PEMS08', 96)": 27.1645,
+   "('Autoformer', 'ECL', 96)": 6.7422,
+   "('Autoformer', 'Traffic', 96)": 7.9998,
+   "('Autoformer', 'PEMS03', 96)": 113.6451,
+   "('Autoformer', 'PEMS07', 96)": 71.2161
+  },
+  "widest_cell_by_model_dataset": {
+   "Autoformer": {
+    "PEMS03": 113.6451,
+    "PEMS04": NaN,
+    "PEMS07": 71.2161,
+    "PEMS08": 27.1645,
+    "ECL": 18.0787,
+    "Traffic": 10.1448
+   },
+   "TimesNet": {
+    "PEMS03": 38.4791,
+    "PEMS04": 45.386,
+    "PEMS07": 16.6443,
+    "PEMS08": 35.9712,
+    "ECL": 28.6522,
+    "Traffic": 3.7805
+   },
+   "FEDformer": {
+    "PEMS03": 42.9562,
+    "PEMS04": NaN,
+    "PEMS07": 25.0593,
+    "PEMS08": NaN,
+    "ECL": 16.6034,
+    "Traffic": 15.8914
+   }
+  }
+ },
+ "decide": {
+  "all": {
+   "pairs": 823,
+   "dec": 614,
+   "dec_pct": 74.6,
+   "disj": 710,
+   "disj_pct": 86.3
+  },
+  "by_dataset": {
+   "PEMS03": {
+    "pairs": 136,
+    "dec": 76,
+    "dec_pct": 55.9,
+    "disj": 111,
+    "disj_pct": 81.6
+   },
+   "PEMS04": {
+    "pairs": 66,
+    "dec": 54,
+    "dec_pct": 81.8,
+    "disj": 59,
+    "disj_pct": 89.4
+   },
+   "PEMS07": {
+    "pairs": 231,
+    "dec": 186,
+    "dec_pct": 80.5,
+    "disj": 210,
+    "disj_pct": 90.9
+   },
+   "PEMS08": {
+    "pairs": 60,
+    "dec": 54,
+    "dec_pct": 90.0,
+    "disj": 58,
+    "disj_pct": 96.7
+   },
+   "ECL": {
+    "pairs": 147,
+    "dec": 87,
+    "dec_pct": 59.2,
+    "disj": 107,
+    "disj_pct": 72.8
+   },
+   "Traffic": {
+    "pairs": 183,
+    "dec": 157,
+    "dec_pct": 85.8,
+    "disj": 165,
+    "disj_pct": 90.2
+   }
+  },
+  "by_horizon_pems": {
+   "12": {
+    "pairs": 113,
+    "dec": 92,
+    "dec_pct": 81.4,
+    "disj": 100,
+    "disj_pct": 88.5
+   },
+   "24": {
+    "pairs": 121,
+    "dec": 89,
+    "dec_pct": 73.6,
+    "disj": 109,
+    "disj_pct": 90.1
+   },
+   "48": {
+    "pairs": 127,
+    "dec": 92,
+    "dec_pct": 72.4,
+    "disj": 108,
+    "disj_pct": 85.0
+   },
+   "96": {
+    "pairs": 132,
+    "dec": 97,
+    "dec_pct": 73.5,
+    "disj": 121,
+    "disj_pct": 91.7
+   }
+  },
+  "by_horizon_ltsf": {
+   "96": {
+    "pairs": 56,
+    "dec": 40,
+    "dec_pct": 71.4,
+    "disj": 47,
+    "disj_pct": 83.9
+   },
+   "192": {
+    "pairs": 73,
+    "dec": 56,
+    "dec_pct": 76.7,
+    "disj": 62,
+    "disj_pct": 84.9
+   },
+   "336": {
+    "pairs": 91,
+    "dec": 69,
+    "dec_pct": 75.8,
+    "disj": 74,
+    "disj_pct": 81.3
+   },
+   "720": {
+    "pairs": 110,
+    "dec": 79,
+    "dec_pct": 71.8,
+    "disj": 89,
+    "disj_pct": 80.9
+   }
+  },
+  "by_model": {
+   "Autoformer": {
+    "pairs": 160,
+    "dec": 120,
+    "dec_pct": 75.0,
+    "disj": 145,
+    "disj_pct": 90.6
+   },
+   "Crossformer": {
+    "pairs": 160,
+    "dec": 111,
+    "dec_pct": 69.4,
+    "disj": 134,
+    "disj_pct": 83.8
+   },
+   "DLinear": {
+    "pairs": 181,
+    "dec": 151,
+    "dec_pct": 83.4,
+    "disj": 169,
+    "disj_pct": 93.4
+   },
+   "FEDformer": {
+    "pairs": 140,
+    "dec": 85,
+    "dec_pct": 60.7,
+    "disj": 108,
+    "disj_pct": 77.1
+   },
+   "Nonstationary_Transformer": {
+    "pairs": 140,
+    "dec": 90,
+    "dec_pct": 64.3,
+    "disj": 110,
+    "disj_pct": 78.6
+   },
+   "PatchTST": {
+    "pairs": 161,
+    "dec": 129,
+    "dec_pct": 80.1,
+    "disj": 145,
+    "disj_pct": 90.1
+   },
+   "TimeMixer": {
+    "pairs": 181,
+    "dec": 151,
+    "dec_pct": 83.4,
+    "disj": 166,
+    "disj_pct": 91.7
+   },
+   "TimesNet": {
+    "pairs": 181,
+    "dec": 110,
+    "dec_pct": 60.8,
+    "disj": 137,
+    "disj_pct": 75.7
+   },
+   "iTransformer": {
+    "pairs": 65,
+    "dec": 48,
+    "dec_pct": 73.8,
+    "disj": 58,
+    "disj_pct": 89.2
+   },
+   "SECrossformer": {
+    "pairs": 71,
+    "dec": 50,
+    "dec_pct": 70.4,
+    "disj": 56,
+    "disj_pct": 78.9
+   },
+   "MultiRel": {
+    "pairs": 94,
+    "dec": 85,
+    "dec_pct": 90.4,
+    "disj": 86,
+    "disj_pct": 91.5
+   },
+   "StructMamba": {
+    "pairs": 112,
+    "dec": 98,
+    "dec_pct": 87.5,
+    "disj": 106,
+    "disj_pct": 94.6
+   }
+  },
+  "ties_equal": 0,
+  "undecidable": 209,
+  "und_gap_median": 6.8827,
+  "und_gap_gt20": 50,
+  "und_gap_ge20": 50,
+  "und_max": {
+   "gap": 74.8109,
+   "spread": 113.6451,
+   "d": "PEMS03",
+   "h": 96,
+   "a": "Autoformer",
+   "b": "Crossformer"
+  },
+  "autoformer_pairs": {
+   "pairs": 160,
+   "dec": 120,
+   "dec_pct": 75.0,
+   "disj": 145,
+   "disj_pct": 90.6
+  },
+  "autoformer_P03_96_pairs": {
+   "pairs": 8,
+   "dec": 0,
+   "dec_pct": 0.0,
+   "disj": 7,
+   "disj_pct": 87.5
+  }
+ },
+ "ltsf": {
+  "cells": {
+   "Autoformer|ECL-96": {
+    "mean": 0.196,
+    "mean4": 0.1956,
+    "s": 6.7,
+    "s_raw": 6.7422,
+    "bold": false,
+    "gap": 26.0751,
+    "wider": 6.7422,
+    "dagger": false
+   },
+   "DLinear|ECL-96": {
+    "mean": 0.195,
+    "mean4": 0.1947,
+    "s": 0.0,
+    "s_raw": 0.0044,
+    "bold": false,
+    "gap": 25.7389,
+    "wider": 0.9739,
+    "dagger": false
+   },
+   "FEDformer|ECL-96": {
+    "mean": 0.195,
+    "mean4": 0.1955,
+    "s": 1.1,
+    "s_raw": 1.1067,
+    "bold": false,
+    "gap": 26.0514,
+    "wider": 1.1067,
+    "dagger": false
+   },
+   "Nonstationary_Transformer|ECL-96": {
+    "mean": 0.173,
+    "mean4": 0.1735,
+    "s": 2.5,
+    "s_raw": 2.5201,
+    "bold": false,
+    "gap": 16.654,
+    "wider": 2.5201,
+    "dagger": false
+   },
+   "PatchTST|ECL-96": {
+    "mean": 0.171,
+    "mean4": 0.1705,
+    "s": 0.4,
+    "s_raw": 0.3814,
+    "bold": false,
+    "gap": 15.2125,
+    "wider": 0.9739,
+    "dagger": false
+   },
+   "TimeMixer|ECL-96": {
+    "mean": 0.17,
+    "mean4": 0.17,
+    "s": 0.6,
+    "s_raw": 0.5759,
+    "bold": false,
+    "gap": 14.9746,
+    "wider": 0.9739,
+    "dagger": false
+   },
+   "TimesNet|ECL-96": {
+    "mean": 0.173,
+    "mean4": 0.1734,
+    "s": 2.7,
+    "s_raw": 2.722,
+    "bold": false,
+    "gap": 16.6483,
+    "wider": 2.722,
+    "dagger": false
+   },
+   "MultiRel|ECL-96": {
+    "mean": 0.145,
+    "mean4": 0.1446,
+    "s": 1.0,
+    "s_raw": 0.9739,
+    "bold": true
+   },
+   "Autoformer|ECL-192": {
+    "mean": 0.207,
+    "mean4": 0.207,
+    "s": 6.1,
+    "s_raw": 6.1383,
+    "bold": false,
+    "gap": 13.0598,
+    "wider": 6.1383,
+    "dagger": false
+   },
+   "DLinear|ECL-192": {
+    "mean": 0.194,
+    "mean4": 0.194,
+    "s": 0.1,
+    "s_raw": 0.0549,
+    "bold": false,
+    "gap": 7.2334,
+    "wider": 0.307,
+    "dagger": false
+   },
+   "FEDformer|ECL-192": {
+    "mean": 0.208,
+    "mean4": 0.208,
+    "s": 4.5,
+    "s_raw": 4.5201,
+    "bold": false,
+    "gap": 13.4895,
+    "wider": 4.5201,
+    "dagger": false
+   },
+   "Nonstationary_Transformer|ECL-192": {
+    "mean": 0.193,
+    "mean4": 0.193,
+    "s": 1.4,
+    "s_raw": 1.384,
+    "bold": false,
+    "gap": 6.7586,
+    "wider": 1.384,
+    "dagger": false
+   },
+   "PatchTST|ECL-192": {
+    "mean": 0.18,
+    "mean4": 0.1799,
+    "s": 0.3,
+    "s_raw": 0.307,
+    "bold": true
+   },
+   "TimeMixer|ECL-192": {
+    "mean": 0.181,
+    "mean4": 0.1814,
+    "s": 0.0,
+    "s_raw": 0.0029,
+    "bold": false,
+    "gap": 0.7837,
+    "wider": 0.307,
+    "dagger": false
+   },
+   "TimesNet|ECL-192": {
+    "mean": 0.186,
+    "mean4": 0.186,
+    "s": 7.8,
+    "s_raw": 7.8017,
+    "bold": false,
+    "gap": 3.2358,
+    "wider": 7.8017,
+    "dagger": true
+   },
+   "SECrossformer|ECL-192": {
+    "mean": 0.187,
+    "mean4": 0.1869,
+    "s": 7.7,
+    "s_raw": 7.7386,
+    "bold": false,
+    "gap": 3.7224,
+    "wider": 7.7386,
+    "dagger": true
+   },
+   "Autoformer|ECL-336": {
+    "mean": 0.236,
+    "mean4": 0.2362,
+    "s": 18.1,
+    "s_raw": 18.0787,
+    "bold": false,
+    "gap": 20.6323,
+    "wider": 18.0787,
+    "dagger": false
+   },
+   "Crossformer|ECL-336": {
+    "mean": 0.187,
+    "mean4": 0.1875,
+    "s": 4.2,
+    "s_raw": 4.2071,
+    "bold": true
+   },
+   "DLinear|ECL-336": {
+    "mean": 0.207,
+    "mean4": 0.2069,
+    "s": 0.0,
+    "s_raw": 0.0278,
+    "bold": false,
+    "gap": 9.4009,
+    "wider": 4.2071,
+    "dagger": false
+   },
+   "FEDformer|ECL-336": {
+    "mean": 0.22,
+    "mean4": 0.2205,
+    "s": 2.4,
+    "s_raw": 2.4,
+    "bold": false,
+    "gap": 14.9727,
+    "wider": 4.2071,
+    "dagger": false
+   },
+   "Nonstationary_Transformer|ECL-336": {
+    "mean": 0.214,
+    "mean4": 0.2136,
+    "s": 5.5,
+    "s_raw": 5.5286,
+    "bold": false,
+    "gap": 12.2308,
+    "wider": 5.5286,
+    "dagger": false
+   },
+   "PatchTST|ECL-336": {
+    "mean": 0.196,
+    "mean4": 0.1962,
+    "s": 0.2,
+    "s_raw": 0.1702,
+    "bold": false,
+    "gap": 4.4682,
+    "wider": 4.2071,
+    "dagger": false
+   },
+   "TimeMixer|ECL-336": {
+    "mean": 0.2,
+    "mean4": 0.1995,
+    "s": 0.8,
+    "s_raw": 0.8212,
+    "bold": false,
+    "gap": 6.0484,
+    "wider": 4.2071,
+    "dagger": false
+   },
+   "TimesNet|ECL-336": {
+    "mean": 0.218,
+    "mean4": 0.218,
+    "s": 28.7,
+    "s_raw": 28.6522,
+    "bold": false,
+    "gap": 13.9917,
+    "wider": 28.6522,
+    "dagger": true
+   },
+   "SECrossformer|ECL-336": {
+    "mean": 0.22,
+    "mean4": 0.22,
+    "s": 4.6,
+    "s_raw": 4.6376,
+    "bold": false,
+    "gap": 14.7659,
+    "wider": 4.6376,
+    "dagger": false
+   },
+   "Autoformer|ECL-720": {
+    "mean": 0.287,
+    "mean4": 0.2872,
+    "s": 5.2,
+    "s_raw": 5.1743,
+    "bold": false,
+    "gap": 25.583,
+    "wider": 5.1743,
+    "dagger": false
+   },
+   "Crossformer|ECL-720": {
+    "mean": 0.218,
+    "mean4": 0.2185,
+    "s": 2.0,
+    "s_raw": 1.9863,
+    "bold": false,
+    "gap": 2.1541,
+    "wider": 3.3319,
+    "dagger": true
+   },
+   "DLinear|ECL-720": {
+    "mean": 0.242,
+    "mean4": 0.2422,
+    "s": 0.1,
+    "s_raw": 0.0691,
+    "bold": false,
+    "gap": 11.7592,
+    "wider": 3.3319,
+    "dagger": false
+   },
+   "FEDformer|ECL-720": {
+    "mean": 0.265,
+    "mean4": 0.2645,
+    "s": 16.6,
+    "s_raw": 16.6034,
+    "bold": false,
+    "gap": 19.1961,
+    "wider": 16.6034,
+    "dagger": false
+   },
+   "Nonstationary_Transformer|ECL-720": {
+    "mean": 0.227,
+    "mean4": 0.227,
+    "s": 8.4,
+    "s_raw": 8.4254,
+    "bold": false,
+    "gap": 5.8471,
+    "wider": 8.4254,
+    "dagger": true
+   },
+   "PatchTST|ECL-720": {
+    "mean": 0.228,
+    "mean4": 0.2283,
+    "s": 1.5,
+    "s_raw": 1.5295,
+    "bold": false,
+    "gap": 6.383,
+    "wider": 3.3319,
+    "dagger": false
+   },
+   "TimeMixer|ECL-720": {
+    "mean": 0.239,
+    "mean4": 0.2388,
+    "s": 0.5,
+    "s_raw": 0.5181,
+    "bold": false,
+    "gap": 10.482,
+    "wider": 3.3319,
+    "dagger": false
+   },
+   "TimesNet|ECL-720": {
+    "mean": 0.29,
+    "mean4": 0.2904,
+    "s": 1.9,
+    "s_raw": 1.8921,
+    "bold": false,
+    "gap": 26.3807,
+    "wider": 3.3319,
+    "dagger": false
+   },
+   "SECrossformer|ECL-720": {
+    "mean": 0.249,
+    "mean4": 0.2492,
+    "s": 9.7,
+    "s_raw": 9.733,
+    "bold": false,
+    "gap": 14.2306,
+    "wider": 9.733,
+    "dagger": false
+   },
+   "MultiRel|ECL-720": {
+    "mean": 0.214,
+    "mean4": 0.2138,
+    "s": 3.3,
+    "s_raw": 3.3319,
+    "bold": true
+   },
+   "StructMamba|ECL-720": {
+    "mean": 0.215,
+    "mean4": 0.2155,
+    "s": 6.1,
+    "s_raw": 6.0642,
+    "bold": false,
+    "gap": 0.7906,
+    "wider": 6.0642,
+    "dagger": true
+   },
+   "Autoformer|Traffic-96": {
+    "mean": 0.63,
+    "mean4": 0.6301,
+    "s": 8.0,
+    "s_raw": 7.9998,
+    "bold": false,
+    "gap": 31.6144,
+    "wider": 7.9998,
+    "dagger": false
+   },
+   "DLinear|Traffic-96": {
+    "mean": 0.649,
+    "mean4": 0.6492,
+    "s": 0.1,
+    "s_raw": 0.1312,
+    "bold": false,
+    "gap": 33.6238,
+    "wider": 0.2321,
+    "dagger": false
+   },
+   "FEDformer|Traffic-96": {
+    "mean": 0.593,
+    "mean4": 0.593,
+    "s": 1.4,
+    "s_raw": 1.4495,
+    "bold": false,
+    "gap": 27.3387,
+    "wider": 1.4495,
+    "dagger": false
+   },
+   "Nonstationary_Transformer|Traffic-96": {
+    "mean": 0.607,
+    "mean4": 0.6071,
+    "s": 2.4,
+    "s_raw": 2.442,
+    "bold": false,
+    "gap": 29.028,
+    "wider": 2.442,
+    "dagger": false
+   },
+   "PatchTST|Traffic-96": {
+    "mean": 0.45,
+    "mean4": 0.4503,
+    "s": 0.3,
+    "s_raw": 0.3402,
+    "bold": false,
+    "gap": 4.3067,
+    "wider": 0.3402,
+    "dagger": false
+   },
+   "TimeMixer|Traffic-96": {
+    "mean": 0.51,
+    "mean4": 0.51,
+    "s": 1.4,
+    "s_raw": 1.3901,
+    "bold": false,
+    "gap": 15.5058,
+    "wider": 1.3901,
+    "dagger": false
+   },
+   "TimesNet|Traffic-96": {
+    "mean": 0.613,
+    "mean4": 0.6126,
+    "s": 3.4,
+    "s_raw": 3.3852,
+    "bold": false,
+    "gap": 29.6641,
+    "wider": 3.3852,
+    "dagger": false
+   },
+   "MultiRel|Traffic-96": {
+    "mean": 0.431,
+    "mean4": 0.4309,
+    "s": 0.2,
+    "s_raw": 0.2321,
+    "bold": true
+   },
+   "Autoformer|Traffic-192": {
+    "mean": 0.669,
+    "mean4": 0.6693,
+    "s": 10.1,
+    "s_raw": 10.1448,
+    "bold": false,
+    "gap": 34.5431,
+    "wider": 10.1448,
+    "dagger": false
+   },
+   "Crossformer|Traffic-192": {
+    "mean": 0.55,
+    "mean4": 0.5504,
+    "s": 0.9,
+    "s_raw": 0.8713,
+    "bold": false,
+    "gap": 20.4069,
+    "wider": 0.8713,
+    "dagger": false
+   },
+   "DLinear|Traffic-192": {
+    "mean": 0.599,
+    "mean4": 0.5992,
+    "s": 0.1,
+    "s_raw": 0.0557,
+    "bold": false,
+    "gap": 26.8858,
+    "wider": 0.3276,
+    "dagger": false
+   },
+   "FEDformer|Traffic-192": {
+    "mean": 0.61,
+    "mean4": 0.6103,
+    "s": 0.9,
+    "s_raw": 0.8505,
+    "bold": false,
+    "gap": 28.2233,
+    "wider": 0.8505,
+    "dagger": false
+   },
+   "Nonstationary_Transformer|Traffic-192": {
+    "mean": 0.619,
+    "mean4": 0.6191,
+    "s": 2.8,
+    "s_raw": 2.8224,
+    "bold": false,
+    "gap": 29.2384,
+    "wider": 2.8224,
+    "dagger": false
+   },
+   "PatchTST|Traffic-192": {
+    "mean": 0.438,
+    "mean4": 0.4381,
+    "s": 0.3,
+    "s_raw": 0.3276,
+    "bold": true
+   },
+   "TimeMixer|Traffic-192": {
+    "mean": 0.513,
+    "mean4": 0.5134,
+    "s": 1.4,
+    "s_raw": 1.4284,
+    "bold": false,
+    "gap": 14.6781,
+    "wider": 1.4284,
+    "dagger": false
+   },
+   "TimesNet|Traffic-192": {
+    "mean": 0.617,
+    "mean4": 0.6173,
+    "s": 0.3,
+    "s_raw": 0.3478,
+    "bold": false,
+    "gap": 29.0307,
+    "wider": 0.3478,
+    "dagger": false
+   },
+   "SECrossformer|Traffic-192": {
+    "mean": 0.579,
+    "mean4": 0.5791,
+    "s": 3.8,
+    "s_raw": 3.8003,
+    "bold": false,
+    "gap": 24.3562,
+    "wider": 3.8003,
+    "dagger": false
+   },
+   "MultiRel|Traffic-192": {
+    "mean": 0.45,
+    "mean4": 0.4502,
+    "s": 2.6,
+    "s_raw": 2.613,
+    "bold": false,
+    "gap": 2.6969,
+    "wider": 2.613,
+    "dagger": false
+   },
+   "Autoformer|Traffic-336": {
+    "mean": 0.705,
+    "mean4": 0.7045,
+    "s": 6.5,
+    "s_raw": 6.528,
+    "bold": false,
+    "gap": 35.7159,
+    "wider": 6.528,
+    "dagger": false
+   },
+   "Crossformer|Traffic-336": {
+    "mean": 0.561,
+    "mean4": 0.5614,
+    "s": 3.9,
+    "s_raw": 3.9366,
+    "bold": false,
+    "gap": 19.3326,
+    "wider": 3.9366,
+    "dagger": false
+   },
+   "DLinear|Traffic-336": {
+    "mean": 0.605,
+    "mean4": 0.6053,
+    "s": 0.1,
+    "s_raw": 0.0976,
+    "bold": false,
+    "gap": 25.1839,
+    "wider": 0.6394,
+    "dagger": false
+   },
+   "FEDformer|Traffic-336": {
+    "mean": 0.635,
+    "mean4": 0.6347,
+    "s": 3.5,
+    "s_raw": 3.4724,
+    "bold": false,
+    "gap": 28.6468,
+    "wider": 3.4724,
+    "dagger": false
+   },
+   "Nonstationary_Transformer|Traffic-336": {
+    "mean": 0.631,
+    "mean4": 0.6308,
+    "s": 1.5,
+    "s_raw": 1.5382,
+    "bold": false,
+    "gap": 28.2007,
+    "wider": 1.5382,
+    "dagger": false
+   },
+   "PatchTST|Traffic-336": {
+    "mean": 0.453,
+    "mean4": 0.4529,
+    "s": 0.6,
+    "s_raw": 0.6394,
+    "bold": true
+   },
+   "TimeMixer|Traffic-336": {
+    "mean": 0.526,
+    "mean4": 0.5263,
+    "s": 1.1,
+    "s_raw": 1.1014,
+    "bold": false,
+    "gap": 13.9403,
+    "wider": 1.1014,
+    "dagger": false
+   },
+   "TimesNet|Traffic-336": {
+    "mean": 0.646,
+    "mean4": 0.646,
+    "s": 3.8,
+    "s_raw": 3.7805,
+    "bold": false,
+    "gap": 29.8874,
+    "wider": 3.7805,
+    "dagger": false
+   },
+   "SECrossformer|Traffic-336": {
+    "mean": 0.605,
+    "mean4": 0.6048,
+    "s": 0.9,
+    "s_raw": 0.9322,
+    "bold": false,
+    "gap": 25.1144,
+    "wider": 0.9322,
+    "dagger": false
+   },
+   "MultiRel|Traffic-336": {
+    "mean": 0.484,
+    "mean4": 0.4837,
+    "s": 1.3,
+    "s_raw": 1.2817,
+    "bold": false,
+    "gap": 6.3743,
+    "wider": 1.2817,
+    "dagger": false
+   },
+   "StructMamba|Traffic-336": {
+    "mean": 0.471,
+    "mean4": 0.4714,
+    "s": 0.6,
+    "s_raw": 0.5712,
+    "bold": false,
+    "gap": 3.9219,
+    "wider": 0.6394,
+    "dagger": false
+   },
+   "Autoformer|Traffic-720": {
+    "mean": 0.721,
+    "mean4": 0.7209,
+    "s": 7.3,
+    "s_raw": 7.3155,
+    "bold": false,
+    "gap": 32.558,
+    "wider": 7.3155,
+    "dagger": false
+   },
+   "Crossformer|Traffic-720": {
+    "mean": 0.604,
+    "mean4": 0.6036,
+    "s": 1.6,
+    "s_raw": 1.6156,
+    "bold": false,
+    "gap": 19.4573,
+    "wider": 1.6156,
+    "dagger": false
+   },
+   "DLinear|Traffic-720": {
+    "mean": 0.646,
+    "mean4": 0.6464,
+    "s": 0.0,
+    "s_raw": 0.0426,
+    "bold": false,
+    "gap": 24.7828,
+    "wider": 0.0931,
+    "dagger": false
+   },
+   "FEDformer|Traffic-720": {
+    "mean": 0.681,
+    "mean4": 0.6809,
+    "s": 15.9,
+    "s_raw": 15.8914,
+    "bold": false,
+    "gap": 28.5927,
+    "wider": 15.8914,
+    "dagger": false
+   },
+   "Nonstationary_Transformer|Traffic-720": {
+    "mean": 0.65,
+    "mean4": 0.6504,
+    "s": 0.3,
+    "s_raw": 0.3429,
+    "bold": false,
+    "gap": 25.2424,
+    "wider": 0.3429,
+    "dagger": false
+   },
+   "PatchTST|Traffic-720": {
+    "mean": 0.486,
+    "mean4": 0.4862,
+    "s": 0.1,
+    "s_raw": 0.0931,
+    "bold": true
+   },
+   "TimeMixer|Traffic-720": {
+    "mean": 0.556,
+    "mean4": 0.5561,
+    "s": 1.1,
+    "s_raw": 1.1153,
+    "bold": false,
+    "gap": 12.5662,
+    "wider": 1.1153,
+    "dagger": false
+   },
+   "TimesNet|Traffic-720": {
+    "mean": 0.659,
+    "mean4": 0.6588,
+    "s": 1.0,
+    "s_raw": 1.0413,
+    "bold": false,
+    "gap": 26.2032,
+    "wider": 1.0413,
+    "dagger": false
+   },
+   "SECrossformer|Traffic-720": {
+    "mean": 0.649,
+    "mean4": 0.6495,
+    "s": 2.8,
+    "s_raw": 2.8442,
+    "bold": false,
+    "gap": 25.1375,
+    "wider": 2.8442,
+    "dagger": false
+   },
+   "MultiRel|Traffic-720": {
+    "mean": 0.531,
+    "mean4": 0.5309,
+    "s": 0.4,
+    "s_raw": 0.3889,
+    "bold": false,
+    "gap": 8.417,
+    "wider": 0.3889,
+    "dagger": false
+   },
+   "StructMamba|Traffic-720": {
+    "mean": 0.513,
+    "mean4": 0.5126,
+    "s": 1.1,
+    "s_raw": 1.1419,
+    "bold": false,
+    "gap": 5.1591,
+    "wider": 1.1419,
+    "dagger": false
+   }
+  },
+  "n_entries": 76,
+  "nonbest": 68,
+  "daggers": [
+   {
+    "cell": [
+     "TimesNet",
+     "ECL",
+     192
+    ],
+    "best": "PatchTST",
+    "gap": 3.2358,
+    "s": 7.8017,
+    "s_best": 0.307
+   },
+   {
+    "cell": [
+     "SECrossformer",
+     "ECL",
+     192
+    ],
+    "best": "PatchTST",
+    "gap": 3.7224,
+    "s": 7.7386,
+    "s_best": 0.307
+   },
+   {
+    "cell": [
+     "TimesNet",
+     "ECL",
+     336
+    ],
+    "best": "Crossformer",
+    "gap": 13.9917,
+    "s": 28.6522,
+    "s_best": 4.2071
+   },
+   {
+    "cell": [
+     "Crossformer",
+     "ECL",
+     720
+    ],
+    "best": "MultiRel",
+    "gap": 2.1541,
+    "s": 1.9863,
+    "s_best": 3.3319
+   },
+   {
+    "cell": [
+     "Nonstationary_Transformer",
+     "ECL",
+     720
+    ],
+    "best": "MultiRel",
+    "gap": 5.8471,
+    "s": 8.4254,
+    "s_best": 3.3319
+   },
+   {
+    "cell": [
+     "StructMamba",
+     "ECL",
+     720
+    ],
+    "best": "MultiRel",
+    "gap": 0.7906,
+    "s": 6.0642,
+    "s_best": 3.3319
+   }
+  ],
+  "n_daggers": 6,
+  "max_s": {
+   "Autoformer": 18.0787,
+   "Crossformer": 4.2071,
+   "DLinear": 0.1312,
+   "FEDformer": 16.6034,
+   "Nonstationary_Transformer": 8.4254,
+   "PatchTST": 1.5295,
+   "TimeMixer": 1.4284,
+   "TimesNet": 28.6522,
+   "SECrossformer": 9.733,
+   "MultiRel": 3.3319,
+   "StructMamba": 6.0642
+  },
+  "min_s": {
+   "Autoformer": 5.1743,
+   "Crossformer": 0.8713,
+   "DLinear": 0.0044,
+   "FEDformer": 0.8505,
+   "Nonstationary_Transformer": 0.3429,
+   "PatchTST": 0.0931,
+   "TimeMixer": 0.0029,
+   "TimesNet": 0.3478,
+   "SECrossformer": 0.9322,
+   "MultiRel": 0.2321,
+   "StructMamba": 0.5712
+  },
+  "widest": [
+   [
+    28.6522,
+    [
+     "TimesNet",
+     "ECL",
+     336
+    ]
+   ],
+   [
+    18.0787,
+    [
+     "Autoformer",
+     "ECL",
+     336
+    ]
+   ],
+   [
+    16.6034,
+    [
+     "FEDformer",
+     "ECL",
+     720
+    ]
+   ],
+   [
+    15.8914,
+    [
+     "FEDformer",
+     "Traffic",
+     720
+    ]
+   ],
+   [
+    10.1448,
+    [
+     "Autoformer",
+     "Traffic",
+     192
+    ]
+   ],
+   [
+    9.733,
+    [
+     "SECrossformer",
+     "ECL",
+     720
+    ]
+   ]
+  ],
+  "timesnet_ecl336_gap": 13.9917
+ },
+ "self": {
+  "Crossformer->SECrossformer": {
+   "cells": [
+    {
+     "cell": [
+      "ECL",
+      336
+     ],
+     "s_back": 4.2071,
+     "s_var": 4.6376,
+     "m_back": 0.1875,
+     "m_var": 0.22
+    },
+    {
+     "cell": [
+      "ECL",
+      720
+     ],
+     "s_back": 1.9863,
+     "s_var": 9.733,
+     "m_back": 0.2185,
+     "m_var": 0.2492
+    },
+    {
+     "cell": [
+      "PEMS04",
+      48
+     ],
+     "s_back": 48.1144,
+     "s_var": 1.8909,
+     "m_back": 0.1609,
+     "m_var": 0.0927
+    },
+    {
+     "cell": [
+      "PEMS07",
+      96
+     ],
+     "s_back": 17.0026,
+     "s_var": 7.7723,
+     "m_back": 0.2547,
+     "m_var": 0.133
+    },
+    {
+     "cell": [
+      "Traffic",
+      192
+     ],
+     "s_back": 0.8713,
+     "s_var": 3.8003,
+     "m_back": 0.5504,
+     "m_var": 0.5791
+    },
+    {
+     "cell": [
+      "Traffic",
+      336
+     ],
+     "s_back": 3.9366,
+     "s_var": 0.9322,
+     "m_back": 0.5614,
+     "m_var": 0.6048
+    },
+    {
+     "cell": [
+      "Traffic",
+      720
+     ],
+     "s_back": 1.6156,
+     "s_var": 2.8442,
+     "m_back": 0.6036,
+     "m_var": 0.6495
+    }
+   ],
+   "n": 7,
+   "var_better_s": 3,
+   "var_better_m": 2,
+   "back_worst_all": 58.6409,
+   "var_worst_all": 9.733,
+   "back_worst_matched": 48.1144,
+   "var_worst_matched": 9.733,
+   "back_median_m": 0.2547,
+   "var_median_m": 0.2492
+  },
+  "iTransformer->MultiRel": {
+   "cells": [
+    {
+     "cell": [
+      "PEMS07",
+      12
+     ],
+     "s_back": 0.1519,
+     "s_var": 1.9313,
+     "m_back": 0.0658,
+     "m_var": 0.0621
+    },
+    {
+     "cell": [
+      "PEMS07",
+      24
+     ],
+     "s_back": 0.208,
+     "s_var": 1.3772,
+     "m_back": 0.0948,
+     "m_var": 0.0871
+    },
+    {
+     "cell": [
+      "PEMS07",
+      48
+     ],
+     "s_back": 0.5333,
+     "s_var": 1.4394,
+     "m_back": 0.15,
+     "m_var": 0.132
+    },
+    {
+     "cell": [
+      "PEMS07",
+      96
+     ],
+     "s_back": 1.4811,
+     "s_var": 3.277,
+     "m_back": 0.2296,
+     "m_var": 0.1953
+    }
+   ],
+   "n": 4,
+   "var_better_s": 0,
+   "var_better_m": 4,
+   "back_worst_all": 6.9077,
+   "var_worst_all": 3.3319,
+   "back_worst_matched": 1.4811,
+   "var_worst_matched": 3.277,
+   "back_median_m": 0.1224,
+   "var_median_m": 0.1096
+  }
+ },
+ "sensitivity": {
+  "n_canonical_config": 81,
+  "n_with_ablation_too": 0,
+  "collisions": [],
+  "cells": 286,
+  "matched": 50,
+  "delta_min": -67.4212,
+  "delta_max": 111.0889,
+  "delta_median": 7.411,
+  "pairs": 1566,
+  "dec_pct": 78.9,
+  "leaders": {
+   "ECL-96": [
+    "MultiRel",
+    "MultiRel"
+   ],
+   "ECL-192": [
+    "PatchTST",
+    "Crossformer"
+   ],
+   "ECL-336": [
+    "Crossformer",
+    "iTransformer"
+   ],
+   "ECL-720": [
+    "MultiRel",
+    "iTransformer"
+   ],
+   "Traffic-96": [
+    "MultiRel",
+    "iTransformer"
+   ],
+   "Traffic-192": [
+    "PatchTST",
+    "iTransformer"
+   ],
+   "Traffic-336": [
+    "PatchTST",
+    "iTransformer"
+   ],
+   "Traffic-720": [
+    "PatchTST",
+    "iTransformer"
+   ]
+  },
+  "leaders_changed": 7,
+  "configs": {
+   "CANONICAL (d256/e3/lr1e-3/batch16/RevIN)": 4,
+   "SE-masked CrossFormer (cross-time attn + SE-masked cross-dimension; canonical d256/e3)": 1,
+   "CANONICAL (d256/e3)": 12,
+   "canonical d256 label_len48 (decoder models)": 12,
+   "canonical (decoder models label_len48)": 8,
+   "canonical d256": 4,
+   "PHASE-3 canonical (d256/e3)": 14,
+   "canonical d256 (Phase-3)": 1,
+   "canonical d256 lr5e-4 (MultiRel protocol)": 25
+  }
+ }
+}

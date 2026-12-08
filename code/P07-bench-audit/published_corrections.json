@@ -1,0 +1,45 @@
+{
+ "_comment": "Transcription errors in audit.json's published_reference values, found 2026-09-24 by checking all 32 matched cells against the source tables (papers/P07-bench-audit/verify_published.py). The frozen record is left unchanged; every generator applies these corrections.",
+ "corrections": [
+  {
+   "model": "TimesNet",
+   "dataset": "PEMS03",
+   "pred_len": 24,
+   "record_value": 0.123,
+   "published_value": 0.118,
+   "source": "S-Mamba, arXiv:2403.11144v3, Table 2 (p. 7); identical in iTransformer, arXiv:2310.06625v4, Table 9 (p. 22)"
+  },
+  {
+   "model": "TimesNet",
+   "dataset": "PEMS03",
+   "pred_len": 48,
+   "record_value": 0.202,
+   "published_value": 0.155,
+   "source": "S-Mamba, arXiv:2403.11144v3, Table 2 (p. 7); identical in iTransformer, arXiv:2310.06625v4, Table 9 (p. 22)"
+  },
+  {
+   "model": "TimesNet",
+   "dataset": "PEMS04",
+   "pred_len": 48,
+   "record_value": 0.187,
+   "published_value": 0.136,
+   "source": "S-Mamba, arXiv:2403.11144v3, Table 2 (p. 7); identical in iTransformer, arXiv:2310.06625v4, Table 9 (p. 22)"
+  },
+  {
+   "model": "TimesNet",
+   "dataset": "PEMS08",
+   "pred_len": 48,
+   "record_value": 0.226,
+   "published_value": 0.198,
+   "source": "S-Mamba, arXiv:2403.11144v3, Table 2 (p. 7); identical in iTransformer, arXiv:2310.06625v4, Table 9 (p. 22)"
+  },
+  {
+   "model": "TimesNet",
+   "dataset": "PEMS08",
+   "pred_len": 96,
+   "record_value": 0.226,
+   "published_value": 0.32,
+   "source": "S-Mamba, arXiv:2403.11144v3, Table 2 (p. 7); identical in iTransformer, arXiv:2310.06625v4, Table 9 (p. 22)"
+  }
+ ]
+}

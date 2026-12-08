@@ -1,0 +1,59 @@
+coverage: cells per dataset {'PEMS03': 35, 'PEMS04': 25, 'PEMS07': 45, 'PEMS08': 24, 'ECL': 36, 'Traffic': 40} | fully covered model x dataset blocks 46 of 72 | models with all 24 cells: ['DLinear', 'TimeMixer', 'TimesNet']
+GPU types named in canonical 'box' strings: ['3060', '3070', '5060', 'A16', 'A4000', 'P4000'] | distinct box strings: 22 | harvest dates: 2026-06-11 to 2026-07-11
+records total 529 | canonical 205 | tagged (config or ablation), excluded 324 | with config 140 | with ablation 193
+status notes on canonical cells: [(('Crossformer', 'PEMS08', 96), 'OOM at batch 32 on 8GB RTX 3070 (forward pass, TwoStageAttention); bat'), (('Crossformer', 'PEMS07', 96), 'OOM at batch 8 on 8GB RTX 5060; batch-4 retry staged (fixup_P07.sh) af')]
+disc by horizon 12 (9, -1.7910447761194128, -30.714285714285715, 10.58823529411764, 6)
+disc by horizon 24 (9, 7.679211280562667, -40.2290076335878, 22.033898305084744, 5)
+disc by horizon 48 (9, 6.633663366336631, -39.543216947525266, 36.36363636363636, 5)
+disc by horizon 96 (5, 21.375000000000004, -67.41293532338308, 65.1798561151079, 3)
+disc by dataset PEMS03 (10, 9.54142947501581, -29.333333333333325, 64.20731707317071, 4)
+disc by dataset PEMS04 (7, -21.512195121951223, -67.41293532338308, 26.691176470588232, 4)
+disc by dataset PEMS07 (8, 1.2995995631598012, -34.372990353697745, 65.1798561151079, 5)
+disc by dataset PEMS08 (7, 4.4444444444444455, -39.543216947525266, 21.375000000000004, 6)
+disc all (32, 5.5390539053905385, -67.41293532338308, 65.1798561151079, 19)
+|disc|>10/20/50%: [23, 18, 3] | h96 cells with |disc|>60%: 3 of 5 | h12 max |disc|: 30.714285714285715
+models per dataset in matched set: {'PEMS03': ['Crossformer', 'TimesNet', 'iTransformer'], 'PEMS04': ['Crossformer', 'TimesNet'], 'PEMS07': ['Crossformer', 'TimesNet', 'iTransformer'], 'PEMS08': ['Crossformer', 'TimesNet']}
+decide PEMS03 136 76 111
+decide PEMS04 66 54 59
+decide PEMS07 231 186 210
+decide PEMS08 60 54 58
+decide ECL 147 87 107
+decide Traffic 183 157 165
+decide all 823 614 710 | undecidable 209 | 75% decidable
+decide by horizon PEMS 12 113 92 81% 100
+decide by horizon PEMS 24 121 89 74% 109
+decide by horizon PEMS 48 127 92 72% 108
+decide by horizon PEMS 96 132 97 73% 121
+decide by horizon LTSF 96 56 40 71% 47
+decide by horizon LTSF 192 73 56 77% 62
+decide by horizon LTSF 336 91 69 76% 74
+decide by horizon LTSF 720 110 79 72% 89
+decide by model Autoformer 160 120 75%
+decide by model Crossformer 160 111 69%
+decide by model DLinear 181 151 83%
+decide by model FEDformer 140 85 61%
+decide by model Nonstationary_Transformer 140 90 64%
+decide by model PatchTST 161 129 80%
+decide by model TimeMixer 181 151 83%
+decide by model TimesNet 181 110 61%
+decide by model iTransformer 65 48 74%
+decide by model SECrossformer 71 50 70%
+decide by model MultiRel 94 85 90%
+decide by model StructMamba 112 98 88%
+gap median 19.5% | pairs with gap<5%: 114, <10%: 233, <20%: 414
+undecidable pairs: gap median 6.9%, max gap 74.8%; involving a model with spread>20%: 92 of 209
+undecidable pairs with gap >= 10%: 81 ; >= 20%: 50
+  largest undecidable gap: PEMS03 96 Autoformer Crossformer gap 74.8% spread 113.6%
+  largest undecidable gap: PEMS03 96 Autoformer Nonstationary_Transformer gap 72.4% spread 113.6%
+  largest undecidable gap: PEMS03 24 Autoformer FEDformer gap 68.5% spread 70.4%
+  largest undecidable gap: PEMS03 96 Autoformer iTransformer gap 67.6% spread 113.6%
+  largest undecidable gap: PEMS03 24 Autoformer PatchTST gap 67.5% spread 70.4%
+ltsf table: non-best entries 68 | undecidable against the column best (dagger) 6
+  best ECL 96 MultiRel 0.1446 spread 1.0 | max spread in column: Autoformer 6.7
+  best ECL 192 PatchTST 0.1799 spread 0.3 | max spread in column: TimesNet 7.8
+  best ECL 336 Crossformer 0.1875 spread 4.2 | max spread in column: TimesNet 28.7
+  best ECL 720 MultiRel 0.2138 spread 3.3 | max spread in column: FEDformer 16.6
+  best Traffic 96 MultiRel 0.4309 spread 0.2 | max spread in column: Autoformer 8.0
+  best Traffic 192 PatchTST 0.4381 spread 0.3 | max spread in column: Autoformer 10.1
+  best Traffic 336 PatchTST 0.4529 spread 0.6 | max spread in column: Autoformer 6.5
+  best Traffic 720 PatchTST 0.4862 spread 0.1 | max spread in column: FEDformer 15.9

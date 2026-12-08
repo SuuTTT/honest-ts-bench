@@ -1,0 +1,112 @@
+=== metrics stored in the record ===
+record keys: {'model': 529, 'dataset': 529, 'pred_len': 529, 'seeds_mse': 529, 'mean_mse': 529, 'published_reference': 156, 'box': 529, 'harvested': 519, 'provenance': 529, 'note': 158, 'status': 2, 'config': 140, 'ablation': 193}
+accuracy fields: ['mean_mse', 'seeds_mse']
+any MAE/RMSE/MAPE/SMAPE anywhere in the file: False
+
+=== the widened records ===
+records total 529 | base canonical 205 | excluded 324 | of the excluded, config says 'canonical': 81
+their config strings: {'CANONICAL (d256/e3/lr1e-3/batch16/RevIN)': 4, 'SE-masked CrossFormer (cross-time attn + SE-masked cross-dimension; canonical d256/e3)': 1, 'CANONICAL (d256/e3)': 12, 'canonical d256 label_len48 (decoder models)': 12, 'canonical (decoder models label_len48)': 8, 'canonical d256': 4, 'PHASE-3 canonical (d256/e3)': 14, 'canonical d256 (Phase-3)': 1, 'canonical d256 lr5e-4 (MultiRel protocol)': 25}
+their models: {'S-Mamba': 16, 'SECrossformer': 2, 'Autoformer': 4, 'FEDformer': 8, 'Nonstationary_Transformer': 8, 'PatchTST': 4, 'iTransformer': 17, 'MultiRel': 14, 'Crossformer': 3, 'StructMamba': 5}
+their datasets: {'PEMS04': 25, 'PEMS07': 4, 'PEMS08': 24, 'PEMS03': 13, 'ECL': 8, 'Traffic': 7}
+distinct (model,dataset,horizon) keys: 81 | colliding with a base canonical cell: 0 | all three-seed: True
+
+=== TASK 1: sensitivity to the 'canonical' definition ===
+---------------- BASE  (paper: 205 cells, config/ablation-free records only) ----------------
+cells: 205 | per-seed runs: 615 | models: 12
+models: ['Autoformer', 'Crossformer', 'DLinear', 'FEDformer', 'MultiRel', 'Nonstationary_Transformer', 'PatchTST', 'SECrossformer', 'StructMamba', 'TimeMixer', 'TimesNet', 'iTransformer']
+cells per dataset: {'PEMS03': 35, 'PEMS04': 25, 'PEMS07': 45, 'PEMS08': 24, 'ECL': 36, 'Traffic': 40}
+matched cells (a published number for the same model/dataset/horizon): 32
+discrepancy (our rerun - published)/published, %:  median +5.5  min -67.4  max +65.2
+our rerun the better number in 14/32 cells
+  within +/- 5%: 4/32 = 12%
+  within +/-10%: 9/32 = 28%
+  within +/-20%: 14/32 = 44%
+  within +/-50%: 29/32 = 91%
+  discrepancy exceeds the cell's own seed spread in 19/32 cells
+seed spread over cells: min 0.0%  median 2.5%  max 113.6%
+per-model median spread: {'DLinear': 0.1, 'iTransformer': 0.7, 'PatchTST': 0.7, 'MultiRel': 1.4, 'StructMamba': 1.8, 'FEDformer': 2.9, 'Nonstationary_Transformer': 3.0, 'TimeMixer': 3.4, 'SECrossformer': 4.2, 'Crossformer': 7.3, 'TimesNet': 7.4, 'Autoformer': 12.1}
+pairwise comparisons: 823 | decidable (gap > wider spread) 614 = 75% | undecidable 209 | disjoint seeds 710 = 86%
+  PEMS03: 136 pairs, 56% decidable, 44% undecidable
+  PEMS04: 66 pairs, 82% decidable, 18% undecidable
+  PEMS07: 231 pairs, 81% decidable, 19% undecidable
+  PEMS08: 60 pairs, 90% decidable, 10% undecidable
+  ECL: 147 pairs, 59% decidable, 41% undecidable
+  Traffic: 183 pairs, 86% decidable, 14% undecidable
+ECL/Traffic leaderboard (best mean MSE per column):
+  ECL      h96   best MultiRel                     0.1446  (spread 1.0%)  among 8 models
+  ECL      h192  best PatchTST                     0.1799  (spread 0.3%)  among 8 models
+  ECL      h336  best Crossformer                  0.1875  (spread 4.2%)  among 9 models
+  ECL      h720  best MultiRel                     0.2138  (spread 3.3%)  among 11 models
+  Traffic  h96   best MultiRel                     0.4309  (spread 0.2%)  among 8 models
+  Traffic  h192  best PatchTST                     0.4381  (spread 0.3%)  among 10 models
+  Traffic  h336  best PatchTST                     0.4529  (spread 0.6%)  among 11 models
+  Traffic  h720  best PatchTST                     0.4862  (spread 0.1%)  among 11 models
+  non-best entries 68 | undecidable against the column best 6
+
+---------------- WIDE  (base + the 81 self-described-canonical records) ----------------
+cells: 286 | per-seed runs: 858 | models: 13
+models: ['Autoformer', 'Crossformer', 'DLinear', 'FEDformer', 'MultiRel', 'Nonstationary_Transformer', 'PatchTST', 'S-Mamba', 'SECrossformer', 'StructMamba', 'TimeMixer', 'TimesNet', 'iTransformer']
+cells per dataset: {'PEMS03': 48, 'PEMS04': 50, 'PEMS07': 49, 'PEMS08': 48, 'ECL': 44, 'Traffic': 47}
+matched cells (a published number for the same model/dataset/horizon): 45
+discrepancy (our rerun - published)/published, %:  median +7.7  min -67.4  max +111.1
+our rerun the better number in 15/45 cells
+  within +/- 5%: 8/45 = 18%
+  within +/-10%: 13/45 = 29%
+  within +/-20%: 21/45 = 47%
+  within +/-50%: 38/45 = 84%
+  discrepancy exceeds the cell's own seed spread in 32/45 cells
+seed spread over cells: min 0.0%  median 1.9%  max 113.6%
+per-model median spread: {'DLinear': 0.1, 'iTransformer': 0.8, 'PatchTST': 0.8, 'StructMamba': 1.0, 'MultiRel': 1.2, 'S-Mamba': 1.4, 'Nonstationary_Transformer': 2.9, 'FEDformer': 2.9, 'TimeMixer': 3.4, 'SECrossformer': 4.2, 'Crossformer': 6.0, 'TimesNet': 7.4, 'Autoformer': 12.1}
+pairwise comparisons: 1566 | decidable (gap > wider spread) 1236 = 79% | undecidable 330 | disjoint seeds 1393 = 89%
+  PEMS03: 264 pairs, 68% decidable, 32% undecidable
+  PEMS04: 288 pairs, 78% decidable, 22% undecidable
+  PEMS07: 276 pairs, 80% decidable, 20% undecidable
+  PEMS08: 264 pairs, 91% decidable, 9% undecidable
+  ECL: 221 pairs, 67% decidable, 33% undecidable
+  Traffic: 253 pairs, 87% decidable, 13% undecidable
+ECL/Traffic leaderboard (best mean MSE per column):
+  ECL      h96   best MultiRel                     0.1446  (spread 1.0%)  among 10 models
+  ECL      h192  best Crossformer                  0.1622  (spread 1.0%)  among 11 models
+  ECL      h336  best iTransformer                 0.1769  (spread 1.1%)  among 11 models
+  ECL      h720  best iTransformer                 0.2123  (spread 4.3%)  among 12 models
+  Traffic  h96   best iTransformer                 0.3961  (spread 1.3%)  among 11 models
+  Traffic  h192  best iTransformer                 0.4158  (spread 0.8%)  among 12 models
+  Traffic  h336  best iTransformer                 0.4283  (spread 0.9%)  among 12 models
+  Traffic  h720  best iTransformer                 0.4580  (spread 0.1%)  among 12 models
+  non-best entries 83 | undecidable against the column best 7
+
+---------------- BASE vs WIDE, side by side ----------------
+cells                          205      286
+per-seed runs                  615      858
+matched cells                   32       45
+discrepancy median            +5.5     +7.7
+discrepancy min              -67.4    -67.4
+discrepancy max              +65.2   +111.1
+matched within +/-10%         9/32    13/45   (28% -> 29%)
+matched within +/-20%        14/32    21/45   (44% -> 47%)
+pairwise comparisons           823     1566
+decidable                      614     1236
+decidable share              74.6%    78.9%
+seed spread min / max     0.0% / 113.6%   0.0% / 113.6%
+ECL/Traffic column leaders that change: 7 of 8
+  ECL      h192  PatchTST       0.1799  ->  Crossformer    0.1622   (new leader gains 9.9%; its config: PHASE-3 canonical (d256/e3))
+  ECL      h336  Crossformer    0.1875  ->  iTransformer   0.1769   (new leader gains 5.6%; its config: PHASE-3 canonical (d256/e3))
+  ECL      h720  MultiRel       0.2138  ->  iTransformer   0.2123   (new leader gains 0.7%; its config: PHASE-3 canonical (d256/e3))
+  Traffic  h96   MultiRel       0.4309  ->  iTransformer   0.3961   (new leader gains 8.1%; its config: PHASE-3 canonical (d256/e3))
+  Traffic  h192  PatchTST       0.4381  ->  iTransformer   0.4158   (new leader gains 5.1%; its config: PHASE-3 canonical (d256/e3))
+  Traffic  h336  PatchTST       0.4529  ->  iTransformer   0.4283   (new leader gains 5.4%; its config: PHASE-3 canonical (d256/e3))
+  Traffic  h720  PatchTST       0.4862  ->  iTransformer   0.4580   (new leader gains 5.8%; its config: PHASE-3 canonical (d256/e3))
+new leaders by model: {'Crossformer': 1, 'iTransformer': 6}
+
+=== TASK 2: Autoformer's diverged seeds ===
+rule: a seed has DIVERGED when its MSE > 1.0 (worse than predicting the
+      training mean on z-normalised data) AND it is >= 1.5x the median of
+      its own cell's seeds.
+cells satisfying the rule over all 205 canonical cells: 2
+    ('Autoformer', 'PEMS03', 96) ['0.479', '0.592', '1.424'] spread 113.6%
+    ('Autoformer', 'PEMS07', 96) ['1.499', '0.799', '0.771'] spread 71.2%
+Autoformer cells: 20 | median spread 12.1% | max spread 113.6%
+Autoformer with the 2 diverged cells dropped: 18 cells | median spread 10.9% | max spread 70.4%
+   (the surviving maximum is ('Autoformer', 'PEMS03', 24))
+alternative (drop only the diverged seed, keep the cell): median 10.9% | max 70.4%
+whole audit: spread range 0.0%-113.6% | with the diverged cells dropped 0.0%-70.4%

@@ -1,0 +1,18 @@
+base : (823, 614, 74.6)
+threshold x0.5906 : (823, 699, 84.9)
+threshold x1.5 : (823, 520, 63.2)
+threshold x2.0 : (823, 466, 56.6)
+threshold x3.0 : (823, 392, 47.6)
+leave-one-seed-out: pairs whose verdict changes in any 2-seed subset : (175, 823, 21.3)
+leave-one-seed-out: decidable under full and all three 2-seed subsets : (603, 823, 73.3)
+diverged Autoformer cells : [('Autoformer', 'PEMS03', 96), ('Autoformer', 'PEMS07', 96)]
+excluding flagged batch-4 cell and 2 diverged cells : (794, 597, 75.2)
+models with all 24 cells : ['DLinear', 'TimeMixer', 'TimesNet']
+pairs among fully covered models : (72, 60, 83.3)
+pairs inside complete model-dataset blocks : (648, 479, 73.9)
+median spread, fully covered models (24 common cells each) : {'DLinear': 0.1, 'TimeMixer': 3.4, 'TimesNet': 7.4}
+welch : {'rule': 614, 'welch': 576, 'both': 572, 'rule_only_total': 42, 'welch_only_total': 4, 'rule_only_by_model_or_h': [('Autoformer', 20), ('h96', 12), ('TimesNet', 10), ('h12', 9), ('Crossformer', 8), ('DLinear', 7), ('FEDformer', 7), ('TimeMixer', 7), ('Nonstationary_Transformer', 7), ('h24', 6), ('PatchTST', 6), ('h192', 5), ('h720', 5), ('StructMamba', 4), ('MultiRel', 4), ('h336', 3), ('SECrossformer', 2), ('h48', 2), ('iTransformer', 2)], 'welch_only_by_model': [('Crossformer', 2), ('PatchTST', 2), ('TimesNet', 2), ('DLinear', 1), ('TimeMixer', 1)]}
+self Crossformer->SECrossformer base : {'cells': 7, 'variant_lower_spread': 3, 'variant_lower_mean': 2}
+self Crossformer->SECrossformer wide : {'cells': 10, 'variant_lower_spread': 4, 'variant_lower_mean': 2}
+self iTransformer->MultiRel base : {'cells': 4, 'variant_lower_spread': 0, 'variant_lower_mean': 4}
+self iTransformer->MultiRel wide : {'cells': 24, 'variant_lower_spread': 9, 'variant_lower_mean': 18}
